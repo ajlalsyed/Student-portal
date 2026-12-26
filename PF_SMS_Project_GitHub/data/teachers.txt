@@ -1,0 +1,4 @@
+T101|Ifra Zaib|Programming Fundamentals, ICT|BSCYS-1A|1234
+T102|Dr. Kamran Ali|Calculus, Applied Physics|BSCS-1A|1234
+T103|Sana Tariq|Functional English, Communication|BSSE-1B|1234
+T104|Ajlal|Cyber|BSCYS-1B|1234
